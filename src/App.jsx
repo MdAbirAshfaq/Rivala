@@ -8,7 +8,6 @@ function App() {
     <>
 <h1 class="text-3xl font-bold text-center underline">
     Hello world!
-    
   </h1>
     </>
   )
