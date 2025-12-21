@@ -4,6 +4,8 @@ import { RouterProvider } from "react-router/dom";
 import App from '../App';
 import Roots from '../Roots/Roots';
 import Home from '../Components/Home/Home/Home';
+import AllContest from '../Pages/AllContest/AllContest';
+import Section from '../Pages/Section/Section';
 
 export const router = createBrowserRouter([
   {
@@ -14,6 +16,14 @@ export const router = createBrowserRouter([
             index: true,
             path: "/",
             Component: Home
+        },
+        {
+          path: "/all-contests",
+          Component: AllContest
+        },
+        {
+          path: "/section",
+          Component: Section
         }
     ]
   },

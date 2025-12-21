@@ -1,9 +1,10 @@
 import React from 'react';
+import Platform from '../Platform/Platform';
 
 const Home = () => {
     return (
-        <div>
-            Home
+        <div className='w-11/12 m-auto' >
+            <Platform></Platform>
         </div>
     );
 };

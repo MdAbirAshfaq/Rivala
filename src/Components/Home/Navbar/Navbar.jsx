@@ -32,7 +32,6 @@ const Header = () => {
         <NavLink to="/section" ><li>Extra Section</li></NavLink>
       </ul>
     </div>
-    <img src="" alt="" />
     <a href='/' className=" text-green-400 font-semibold text-xl">Rivala</a>
   </div>
   <div className="navbar-center hidden lg:flex">
