@@ -7,6 +7,7 @@ import Home from '../Components/Home/Home/Home';
 import AllContest from '../Pages/AllContest/AllContest';
 import Section from '../Pages/Section/Section';
 import Login from '../Pages/Login/Login';
+import Register from '../Pages/Register/Register';
 
 export const router = createBrowserRouter([
   {
@@ -29,6 +30,10 @@ export const router = createBrowserRouter([
         {
           path: "/login",
           Component: Login
+        },
+        {
+          path: "/register",
+          Component: Register
         }
     ]
   },
