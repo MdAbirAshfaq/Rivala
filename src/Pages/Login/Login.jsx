@@ -1,10 +1,17 @@
 import React from 'react';
+import { useForm } from 'react-hook-form';
+import { Link } from 'react-router';
+import useAuth from '../../hooks/useAuth';
+import GoogleLogin from '../../Auth/AuthLogin/GoogleLogin';
 
 const Login = () => {
 
-    const handleReg = (data) => {
-    console.log('after register', data);
-    registerUser(data.email, data.password)
+  const { register, handleSubmit, formState: { errors } } = useForm();
+  const {signInUser} = useAuth()
+
+  const handleReg = (data) => {
+    console.log('after register', data); 
+    signInUser(data.email, data.password)
     .then( result => {
       console.log(result.user)
     })
@@ -12,9 +19,10 @@ const Login = () => {
       console.log(error)
     })
   };
-    return (
-        <div>
-                  <div className="m-auto w-1/3 rounded-lg main-div reg-div mb-12 mt-12">
+
+  return (
+    <div>
+      <div className="m-auto w-1/3 rounded-lg main-div reg-div mb-12 mt-12">
         <form onSubmit={handleSubmit(handleReg)} className="fieldset bg-sky-50 card-div220 border-base-300 rounded-box border p-6">
 
           <h1 className="text-center text-[20px]">Welcome back!</h1>
@@ -42,12 +50,12 @@ const Login = () => {
           <h3><a href="#">Forgot your Password?</a></h3>
 
           <button type="submit" className="btn bg-green-400 mt-3">Login</button>
-          {/* <GoogleLogin></GoogleLogin> */}
+          <GoogleLogin></GoogleLogin>
           <h4>Don't have an account? <Link to="/Register"><span className='font-bold'>Register</span></Link></h4>
         </form>
       </div>
-        </div>
-    );
+    </div>
+  );
 };
 
 export default Login;
