@@ -1,0 +1,11 @@
+@media screen and (max-width: 600px) {
+  .select-div {
+    height: 65px;
+  }
+
+  .select-div1{
+    width: 405px;
+  }
+}
+
+
