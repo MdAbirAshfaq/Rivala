@@ -6,6 +6,7 @@ import Roots from '../Roots/Roots';
 import Home from '../Components/Home/Home/Home';
 import AllContest from '../Pages/AllContest/AllContest';
 import Section from '../Pages/Section/Section';
+import Login from '../Pages/Login/Login';
 
 export const router = createBrowserRouter([
   {
@@ -24,6 +25,10 @@ export const router = createBrowserRouter([
         {
           path: "/section",
           Component: Section
+        },
+        {
+          path: "/login",
+          Component: Login
         }
     ]
   },
