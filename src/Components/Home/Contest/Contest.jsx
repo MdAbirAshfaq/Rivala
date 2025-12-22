@@ -1,6 +1,7 @@
 import React from 'react';
 import { popularContests } from '../../../../public/popularContest';
 import { DollarSign, Users } from 'lucide-react';
+import { Link } from 'react-router';
 
 const Contest = () => {
 
@@ -33,7 +34,7 @@ const Contest = () => {
               </div>
               <div className="p-6">
                 <h3 className="text-xl font-bold text-gray-800 mb-3">{contest.name}</h3>
-                <p className="text-gray-600 mb-4 text-sm leading-relaxed">{contest.description.slice(0, 100)}...</p>
+                <p className="text-gray-600 mb-4 text-sm leading-relaxed">{contest.description}</p>
                 <div className="flex items-center justify-between mb-4 text-sm">
                   <div className="flex items-center gap-2 text-blue-600"><Users size={18} />
                     <span className="font-semibold">{contest.participants} Participants</span>
@@ -48,7 +49,7 @@ const Contest = () => {
           ))}
         </div>
         <div className="text-center mt-12">
-          <button onClick={() => console.log("Navigate to /all-contests")}className="bg-purple-600 hover:bg-purple-700 text-white px-10 py-4 rounded-full text-lg font-semibold transition duration-300 shadow-lg">Show All Contests →</button>
+          <Link to="/all-contests"><button onClick={() => console.log("Navigate to /all-contests")}className="bg-purple-600 hover:bg-purple-700 text-white px-10 py-4 rounded-full text-lg font-semibold transition duration-300 shadow-lg">Show All Contests →</button></Link>
         </div>
       </section>
     </div>

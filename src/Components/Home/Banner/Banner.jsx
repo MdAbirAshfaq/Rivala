@@ -4,7 +4,7 @@ import React, { useState } from 'react';
 const Banner = () => {
 
    const [searchCategory, setSearchCategory] = useState('')
-   const categories = ['All', 'Gaming', 'Photography', 'Writing', 'Coding', 'Design', 'Video']
+   const categories = ['All', 'Gaming', 'Photography', 'Writing', 'Coding', 'Design', 'Videography']
 
     const handleSearch = () => {
     console.log("Searching for category:", searchCategory);

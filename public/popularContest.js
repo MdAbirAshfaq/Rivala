@@ -1,7 +1,7 @@
 export const popularContests = [
     {
       id: 1,
-      name: "Epic Gaming Tournament 2024",
+      name: "Epic Gaming Tournament 2026",
       category: "Gaming",
       image: "https://images.unsplash.com/photo-1542751371-adc38448a05e?w=400",
       participants: 450,
@@ -52,7 +52,7 @@ export const popularContests = [
     {
       id: 6,
       name: "Short Film Festival",
-      category: "Video",
+      category: "Videography",
       image: "https://images.unsplash.com/photo-1485846234645-a62644f84728?w=400",
       participants: 215,
       description: "Create compelling short films that tell powerful stories. Showcase your cinematography skills and win recognition in the film community.",
